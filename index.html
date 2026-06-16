@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en-US">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sequencing animations - Asynchronous JavaScript Stages</title>
+    <script type="text/javascript" src="main.js" defer></script>
+    <link href="style.css" rel="stylesheet">
+  </head>
+
+  <body>
+    <div class="app-container">
+      <header>
+        <h1>Asynchronous Sequencing Animations</h1>
+        <p>Visualizing execution stages sequentially | Developer: <span class="dev-name">Abin Antony</span></p>
+      </header>
+
+      <div class="workspace">
+        <!-- Stages Panel (Left) -->
+        <div class="glass-panel stages-panel">
+          <h2 class="panel-title">Execution Stages</h2>
+          
+          <div class="stepper-container" style="margin-top: 2rem; margin-bottom: 2rem;">
+            <div class="stepper-line">
+              <div id="stepper-line-fill" class="stepper-line-fill"></div>
+            </div>
+            <div id="step-1" class="step-node">
+              1
+              <span class="step-label">Stage 1</span>
+            </div>
+            <div id="step-2" class="step-node">
+              2
+              <span class="step-label">Stage 2</span>
+            </div>
+            <div id="step-3" class="step-node">
+              3
+              <span class="step-label">Stage 3</span>
+            </div>
+          </div>
+
+          <div class="console-container" style="margin-top: 2rem;">
+            <div class="console-header">
+              <span>Stage Execution Logs</span>
+              <span id="loop-counter" style="color: var(--accent-primary); font-weight: 500;">Run: #1</span>
+            </div>
+            <div id="console-logs" class="console-panel">
+              <!-- Chronological stages output logs -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Output Canvas Panel (Right) -->
+        <div class="glass-panel playground-panel">
+          <div class="playground-header">
+            <h2 class="panel-title">Animation Output</h2>
+            <div id="status-badge" class="status-indicator">
+              <span class="pulse-dot"></span>
+              <span id="status-text">Starting...</span>
+            </div>
+          </div>
+          
+          <div id="alice-container">
+            <img id="alice1" src="alice.svg" role="img" alt="silhouette of crouching long haired character in dress and short boots">
+            <img id="alice2" src="alice.svg" role="img" alt="silhouette of crouching long haired character in dress and short boots">
+            <img id="alice3" src="alice.svg" role="img" alt="silhouette of crouching long haired character in dress and short boots">
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
